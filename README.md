@@ -65,8 +65,9 @@ I enjoy thinking through problems, connecting them to **business outcomes**, and
 
 Staying healthy is a **deliberate, lifelong pursuit**. In a world full of convenience and excess, I choose challenge, consistency, and progress over perfection.
 
-## Current Projects
+## Product work
 
-MVP: [Socialists Project](https://github.com/users/getsapalacios/projects/3)
-
-MVP: Notebook Creation
+- Approval-first social media tools for small businesses and agencies
+- Lead follow-up and client communication automations
+- Real estate deal-screening and property operations tools
+- Personal productivity and life-admin assistants
