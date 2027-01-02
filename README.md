@@ -57,8 +57,6 @@ I focus on:
 
 ## 👤 Who I Am Beyond the Code
 
-I’m a **mother of three daughters**, which grounds how I think about responsibility, long-term outcomes, and building things that last.
-
 I’m deeply curious. When something captures my interest, I dig in, understand it end-to-end, and work to improve it — whether it’s a system, a process, or a strategy.
 
 I enjoy thinking through problems, connecting them to **business outcomes**, and exploring tradeoffs and second-order effects.
